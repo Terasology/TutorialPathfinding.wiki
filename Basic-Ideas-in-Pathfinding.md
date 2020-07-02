@@ -42,4 +42,11 @@ Notice how the algorithm checks it's neighbouring nodes in the order they were a
 A-star is the most popular path-finding algorithm in use today. It is an extension of Dijkstra's and uses some other information to proceed with the processing of nodes. 
 
 ### Explanation 
-The algorithm always goes in the direction which it feels might lead to the shortest path based on a heuristic's function.
+The algorithm always goes in the direction which it feels might lead to the shortest path using estimations based on a heuristic's function. We define a new function f(n) = g(n) + h(n). Unlike Dikjstra's at each step, which uses only the distance to the node (g(n)) we also use an estimation of how far the node might be from it's end goal (h(n)). In most cases, the heuristics function will be a Manhattan Distance (Fast Distance) or a Euclidean Distance (Actual Distance). 
+
+### Implementation
+The implementation of A-star is almost the same, except, instead of only calculating distance at each node, we calculate the distance + heuristic (g + h).
+
+## Theta Star
+In most games, the easiest way to represent the terrain is by using grids. Since, Terasology is voxel based, it makes it even easier. However, this poses some problems for pathfinding. Since the neighbours to every node are available in the 8 directions, it limits our path possibilities to 45 degree paths which may not necessary be the shortest path. That's where Theta star steps in. This is an extension to A star with a difference in the update vertex step (The step where we move to a node). The parent of a node can be any node which has a line of sight to the current node, not just it's neighbour.
+//Implementation and detailed explanation TODO since not too relevant.
