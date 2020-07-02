@@ -10,18 +10,36 @@ A remarkable property of this algorithm is that, whenever we 'move' to a node, i
 `for (int i = 1; i <= n; i++) distance[i] = INF;`
 
 `distance[x] = 0;`
+
 `q.push({0,x});`
+
 `while (!q.empty()) {`
+
 `int a = q.top().second; q.pop();`
+
 `if (processed[a]) continue;`
+
 `processed[a] = true;`
+
 `for (auto u : adj[a]) {`
+
 `int b = u.first, w = u.second;`
+
 `if (distance[a]+w < distance[b]) {`
+
 `distance[b] = distance[a]+w;`
+
 `q.push({-distance[b],b});`
+
 `}`
 
-Generally, a priority queue (denoted by q) is used that always has the maximum valued node at the top. Since we want minimum, we use the negative values instead of modifying the data-structure.
+
+Generally, a priority queue (denoted by q) is used that always has the maximum valued node at the top. Since we are interested in the minimum value, we use negative values instead of modifying the data-structure. 
+
+Notice how the algorithm checks it's neighbouring nodes in the order they were added (which could be any random). This could highly affect computation time since we might analyse nodes in the 'wrong' (less efficient) order and end up doing more calculations than needed. That is where A-star adds some sort of direction to the processing of nodes.
 
 ## A-star algorithm  
+A-star is the most popular path-finding algorithm in use today. It is an extension of Dijkstra's and uses some other information to proceed with the processing of nodes. 
+
+### Explanation 
+The algorithm always goes in the direction which it feels might lead to the shortest path based on a heuristic's function.
