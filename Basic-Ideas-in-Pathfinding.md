@@ -50,3 +50,5 @@ The implementation of A-star is almost the same, except, instead of only calcula
 ## Theta Star
 In most games, the easiest way to represent the terrain is by using grids. Since, Terasology is voxel based, it makes it even easier. However, this poses some problems for pathfinding. Since the neighbours to every node are available in the 8 directions, it limits our path possibilities to 45 degree paths which may not necessary be the shortest path. That's where Theta star steps in. This is an extension to A star with a difference in the update vertex step (The step where we move to a node). The parent of a node can be any node which has a line of sight to the current node, not just it's neighbour.
 //Implementation and detailed explanation TODO since not too relevant.
+
+https://arxiv.org/pdf/1401.3843.pdf
