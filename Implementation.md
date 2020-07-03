@@ -73,6 +73,43 @@ Each region represents a group of sweeps that are connected. When we find sweeps
                     `region.setPassable(block.x() - worldPos.x, block.z() - worldPos.z);`
                 `}`
             `}`
+This comes from findRegions in FloorFinder.java . We iterate over all the sweeps and map the current sweeps region to the neighbours. Since we iterate from up to down, this cascades all the way up to the topmost neigbour. Thus, effectively mapping all the neighbouring sweeps to a common region.
 
 ## Floors
+
+Floors are groups of regions in our third level of abstraction for Hierarchical Pathfinding. They are basically regions which are merged if they are neighbouring to each other. 
+
+        `for (Region region : regions) {`
+            `if (region.floor != null) {`
+                `continue;`
+            `}`
+            `Floor floor = new Floor(map, map.floors.size());`
+            `map.floors.add(floor);`
+
+            `List<Region> stack = Lists.newLinkedList();`
+            `stack.add(0, region);`
+
+            `while (!stack.isEmpty()) {`
+                `Collections.sort(stack, new Comparator<Region>() {`
+                    `@Override`
+                    `public int compare(Region o1, Region o2) {`
+                        `return o1.id < o2.id ? -1 : o1.id > o2.id ? 1 : 0;`
+                    `}`
+                `});`
+                `Region current = stack.remove(0);`
+                `if (current.floor != null) {`
+                    `continue;`
+                `}`
+                `if (!floor.overlap(current)) {`
+                    `floor.merge(current);`
+
+                    `Set<Region> neighborRegions = current.getNeighborRegions();`
+                    `for (Region neighborRegion : neighborRegions) {`
+                        `if (neighborRegion.floor == null) {`
+                            `stack.add(neighborRegion);`
+                        `}`
+                    `}`
+                `}`
+            `}`
+        `}`
 
