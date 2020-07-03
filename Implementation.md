@@ -51,5 +51,28 @@ Sweeps represent blocks that are lined next to each other without any holes or c
 
 This comes from findSweeps() in FloorFinder.java. If the left neighbour of the current block is Walkable, (since we iterate from left to right and it has already been processed), we can just set the current block's sweep as the left neighbour's, otherwise, we create a new Sweep for this block and move on. 
 
+## Regions
+Each region represents a group of sweeps that are connected. When we find sweeps, we also add neighbours to the sweeps that can only come from the upNeighbours. Now we iterate over all the sweeps and all the blocks from neighbouring sweeps are mapped to a common region.
+
+            `for (Sweep sweep : sweeps) {`
+                `if (sweep.neighbor != null && sweep.neighborCount == count.get(sweep.neighbor)) {`
+                    `sweep.region = sweep.neighbor;`
+                `} else {`
+                    `sweep.region = new Region(regions.size());`
+                    `regions.add(sweep.region);`
+                `}`
+            `}`
+            `for (int x = 0; x < NavGraphChunk.SIZE_X; x++) {`
+                `int offset = x + z * NavGraphChunk.SIZE_Z;`
+                `NavGraphCell cell = map.cells[offset];`
+
+                `for (WalkableBlock block : cell.blocks) {`
+                    `Sweep sweep = sweepMap.remove(block);`
+                    `Region region = sweep.region;`
+                    `regionMap.put(block, region);`
+                    `region.setPassable(block.x() - worldPos.x, block.z() - worldPos.z);`
+                `}`
+            `}`
+
 ## Floors
 
