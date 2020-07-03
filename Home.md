@@ -2,7 +2,7 @@
 
 Here, you will be introduced to most of the basic concepts in path-finding along with their implementation in **Terasology**.
 
-## Basic Ideas in Pathfinding 
+## [Basic Ideas in Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki/Basic-Ideas-in-Pathfinding) 
 
 This section describes common algorithms used in pathfinding. 
 
@@ -14,7 +14,7 @@ This section describes common algorithms used in pathfinding.
 ## Hierarchal A-star
 It becomes very important to cut down the number of nodes to even make pathfinding feasible. That is where Hierarchical pathfinding can help us.
 
-## Implementation
+## [Implementation](https://github.com/Terasology/TutorialPathfinding/wiki/Implementation)
 
 This section describes the implementation details of the different levels of abstraction we have in terms of Hierarchical Pathfinding.
 
@@ -22,11 +22,11 @@ This section describes the implementation details of the different levels of abs
 ### NavGraphChunks, Regions, Floors and Sweeps
 ### Connecting Floors, and Regions to Neighbours
 
-## Walking along the path
+## [Walking Along Path](https://github.com/Terasology/TutorialPathfinding/wiki/Walking-Along-Path)
 
-This section describes the behaviour nodes that do the actual moving along the path once a path has been found.
+This section describes the behavior nodes that do the actual moving along the path once a path has been found.
 
-## Finding paths
+## [Finding Paths](https://github.com/Terasology/TutorialPathfinding/wiki/Finding-Paths)
 
 This section gives examples of how to compute paths using the PathfinderSystem.
 
