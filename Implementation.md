@@ -113,3 +113,5 @@ Floors are groups of regions in our third level of abstraction for Hierarchical 
             `}`
         `}`
 
+The stack has a custom comparator that sorts the regions in increasing order of ids. Thus current will be the region with the largest id.
+
