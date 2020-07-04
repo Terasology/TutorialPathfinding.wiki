@@ -11,7 +11,7 @@ This section describes common algorithms used in pathfinding.
 ### A-star
 ### Theta star
 
-## Hierarchal A-star
+## [Hierarchical Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki/Hierarchical-A-Star)
 It becomes very important to cut down the number of nodes to even make pathfinding feasible. That is where Hierarchical pathfinding can help us.
 
 ## [Implementation](https://github.com/Terasology/TutorialPathfinding/wiki/Implementation)
