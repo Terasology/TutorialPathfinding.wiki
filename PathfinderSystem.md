@@ -1,4 +1,4 @@
-# Finding Paths
+# Pathfinder System
 The Pathfinder System allows developers easy access to creating paths without having to worry too much about the Implementation details. It makes use of Futures (https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Future.html). 
 
         `SettableFuture<List<Path>> pathFuture = pathfinderSystem.requestPath(`
