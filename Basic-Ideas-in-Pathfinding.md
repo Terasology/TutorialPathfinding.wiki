@@ -6,33 +6,21 @@ We first assign the distance to all nodes as infinity except the one we start at
 A remarkable property of this algorithm is that, whenever we 'move' to a node, it's distance is fixed, and that is the shortest distance.
 
 ### Implementation
-
-`for (int i = 1; i <= n; i++) distance[i] = INF;`
-
-`distance[x] = 0;`
-
-`q.push({0,x});`
-
-`while (!q.empty()) {`
-
-`int a = q.top().second; q.pop();`
-
-`if (processed[a]) continue;`
-
-`processed[a] = true;`
-
-`for (auto u : adj[a]) {`
-
-`int b = u.first, w = u.second;`
-
-`if (distance[a]+w < distance[b]) {`
-
-`distance[b] = distance[a]+w;`
-
-`q.push({-distance[b],b});`
-
-`}`
-
+```java
+for (int i = 1; i <= n; i++) distance[i] = INF;
+distance[x] = 0;
+q.push({0,x});
+while (!q.empty()) {
+int a = q.top().second; q.pop();
+if (processed[a]) continue;
+processed[a] = true;
+for (auto u : adj[a]) {
+int b = u.first, w = u.second;
+if (distance[a]+w < distance[b]) {
+distance[b] = distance[a]+w;
+q.push({-distance[b],b});
+}
+```
 
 Generally, a priority queue (denoted by q) is used that always has the maximum valued node at the top. Since we are interested in the minimum value, we use negative values instead of modifying the data-structure. 
 
