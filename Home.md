@@ -27,5 +27,5 @@ Even after constructing a path, it can be pretty tricky to make a character foll
 
 ## Finding Paths
 This section describes all the utility functions that a developer who wants to use Pathfinding might need.
-> * [The PathfinderSystem](https://github.com/Terasology/TutorialPathfinding/wiki/Finding-Paths)
+> * [The PathfinderSystem](https://github.com/Terasology/TutorialPathfinding/wiki/PathfinderSystem)
 > * General Pathfinder
