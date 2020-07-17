@@ -40,7 +40,7 @@ Let us add a MinionMoveComponent since a lot of the behavior nodes depend on the
 
 `"MinionMove": {}`
 Next let's add some behavior. Define a behavior file, `basicMoveTo.behavior`. Add these lines of code.
-``` JSON
+```
 {
     sequence: [
         {
