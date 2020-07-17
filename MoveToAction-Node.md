@@ -2,7 +2,7 @@
 This section will introduce you to the most fundamental movement node in Terasology which is used by more complex behaviors. 
 
 When you spawn, you have 2 blocks with you. A spawner block (which is a birch cube), and a target block (which is a birch flower type thing). Place the spawner block and target block and activate item 1. You should see a white floating cube on top of the spawner block. Notice how it doesn't do anything? That's because we haven't added any behaviors to it. Open up `baseGooey.prefab` located in assets/prefabs of TutorialPathfinding. 
-``` JSON
+``` 
 {
     "alwaysRelevant": true,
     "persisted" : true,
@@ -39,7 +39,10 @@ When you spawn, you have 2 blocks with you. A spawner block (which is a birch cu
 Let us add a MinionMoveComponent since a lot of the behavior nodes depend on the values stored inside this component. 
 
 `"MinionMove": {}`
+
+
 Next let's add some behavior. Define a behavior file, `basicMoveTo.behavior`. Add these lines of code.
+
 ```
 {
     sequence: [
@@ -64,8 +67,8 @@ Next let's add some behavior. Define a behavior file, `basicMoveTo.behavior`. Ad
 }
 ```
 The set_speed node sets the speed of the entity. The loop control node keeps repeating the sequence a number of times and the move_to behavior is the node that actually does the moving. It makes the Actor move in a straight line to whatever it's MinionMoveComponent's target points to. To link the behavior and the entity, add this to the prefab.
-``` JSON
-"Behavior" : {
+``` 
+"Behavior": {
             "tree": "TutorialPathfinding:basicPathfinding"
         }
 ```
