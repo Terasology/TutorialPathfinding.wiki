@@ -53,6 +53,7 @@ A path is essentially a list of nodes, and since we have passed in a lineOfSight
 
 ### PathHighlighting
 There exists a nice decoupled path highlighting package within TutorialPathfinding that will allow you to easily highlight paths. However, the system accepts an ArrayList of Vector3fs instead of an ArrayList of nodes which is returned in findPath(). Luckily, there is a helper function that lets you do exactly that.
+
 `ArrayList<Vector3f> pathBlockPositions = convertPathToVectors(path);`
 `pathBlockPositions.add(0, endWalkableBlock);`
 
