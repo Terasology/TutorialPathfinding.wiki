@@ -1,9 +1,9 @@
-- Pathfinding Expert
+- ### Pathfinding Expert
     - [Basic Ideas in Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki#basic-ideas-in-pathfinding)
     - [Hierarchical Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki#hierarchical-pathfinding)
     - [Walking Along a Path](https://github.com/Terasology/TutorialPathfinding/wiki#walking-along-the-path)
     - [Finding paths](https://github.com/Terasology/TutorialPathfinding/wiki#finding-paths)
-- Developer's Section
+- ### Developer's Section
     - [Compute Path between two points](https://github.com/Terasology/TutorialPathfinding/wiki/Compute-path-between-two-points)
     - [Implement a MoveTo behavior](https://github.com/Terasology/TutorialPathfinding/wiki/MoveToAction-Node)
     - [Move along an actual path](https://github.com/Terasology/TutorialPathfinding/wiki/Combining-the-two)
