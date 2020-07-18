@@ -1,5 +1,5 @@
 ### MoveToAction 
-This section will introduce you to the most fundamental movement node in Terasology which is used by more complex behaviors. 
+This section will introduce you to the most fundamental movement node in Terasology which is used by more complex behaviors. Check out [Walking Along a Path](https://github.com/Terasology/TutorialPathfinding/wiki/Walking-Along-Path) to get a basic idea if you'd like to.
 
 When you spawn, you have 2 blocks with you. A spawner block (which is a birch cube), and a target block (which is a birch flower type thing). Place the spawner block and target block and activate item 1. You should see a white floating cube on top of the spawner block. Notice how it doesn't do anything? That's because we haven't added any behaviors to it. Open up `baseGooey.prefab` located in assets/prefabs of TutorialPathfinding. 
 ``` 
