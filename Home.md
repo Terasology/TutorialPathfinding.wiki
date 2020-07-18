@@ -2,10 +2,10 @@ Welcome to the Tutorial Pathfinding wiki!. Here you will be introduced to the ba
 
 
 ### Pathfinding Expert
-- [Basic Ideas in Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki#basic-ideas-in-pathfinding)
+- [Basic Ideas in Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki/Basic-Ideas-in-Pathfinding)
 - [Hierarchical Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki#hierarchical-pathfinding)
-- [Walking Along a Path](https://github.com/Terasology/TutorialPathfinding/wiki#walking-along-the-path)
-- [Finding paths](https://github.com/Terasology/TutorialPathfinding/wiki#finding-paths)
+- [Walking Along a Path](https://github.com/Terasology/TutorialPathfinding/wiki/Hierarchical-A-Star)
+- [Finding paths](https://github.com/Terasology/TutorialPathfinding/wiki/PathfinderSystem)
 ### Developer's Section
 - [Compute Path between two points](https://github.com/Terasology/TutorialPathfinding/wiki/Compute-path-between-two-points)
 - [Implement a MoveTo behavior](https://github.com/Terasology/TutorialPathfinding/wiki/MoveToAction-Node)
