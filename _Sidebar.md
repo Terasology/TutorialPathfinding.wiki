@@ -5,7 +5,7 @@
     - [Walking Along a Path](https://github.com/Terasology/TutorialPathfinding/wiki/Walking-Along-Path)
     - [Finding paths](https://github.com/Terasology/TutorialPathfinding/wiki/PathfinderSystem)
 - ### Developer's Section
-    - [Home](https://github.com/Terasology/TutorialPathfinding/wiki/Home-Page)
+    - [Home](https://github.com/Terasology/TutorialPathfinding/wiki/Developer-Section)
     - [Compute Path between two points](https://github.com/Terasology/TutorialPathfinding/wiki/Compute-path-between-two-points)
     - [Implement a MoveTo behavior](https://github.com/Terasology/TutorialPathfinding/wiki/MoveToAction-Node)
     - [Move along an actual path](https://github.com/Terasology/TutorialPathfinding/wiki/Combining-the-two)
