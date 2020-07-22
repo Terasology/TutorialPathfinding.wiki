@@ -35,5 +35,5 @@ Up until now, we have implemented static pathfinding. We first compute the path,
     ]
 }
 ```
-The `setup_continuous_pathfinding` node is essential for characters following a moving object.
+The `setup_continuous_pathfinding` node is essential for characters following a moving object. This allows for the path to be interrupted and for the revision of path calculation.
 
