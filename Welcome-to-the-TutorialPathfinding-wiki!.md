@@ -1,4 +1,4 @@
-# Welcome to the TutorialPathfinding wiki!
+
 
 Here, you will be introduced to most of the basic concepts in path-finding along with their implementation in **Terasology**.
 
