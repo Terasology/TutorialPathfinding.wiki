@@ -2,6 +2,7 @@
     - [Home](https://github.com/Terasology/TutorialPathfinding/wiki/Home-Page)
     - [Basic Ideas in Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki/Basic-Ideas-in-Pathfinding)
     - [Hierarchical Pathfinding](https://github.com/Terasology/TutorialPathfinding/wiki/Hierarchical-A-Star)
+    - [Implementation of HPA*](https://github.com/Terasology/TutorialPathfinding/wiki/Implementation)
     - [Walking Along a Path](https://github.com/Terasology/TutorialPathfinding/wiki/Walking-Along-Path)
     - [Finding paths](https://github.com/Terasology/TutorialPathfinding/wiki/PathfinderSystem)
 - ### Developer's Section
