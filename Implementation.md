@@ -1,4 +1,4 @@
-# Implementation
+
 This function deals with Implementation details of the Pathfinding System we have set up.
 
 ## Walkable Blocks
