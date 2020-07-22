@@ -1,4 +1,4 @@
-# Basic Ideas in Pathfinding
+
 ## Dijkstra's algorithm
 Dijkstra's is a very well known pathfinding algorithm that finds the shortest paths between nodes by traversing the nodes in the order of least distances. 
 ### Explanation
